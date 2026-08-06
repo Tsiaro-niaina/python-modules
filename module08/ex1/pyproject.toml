@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "ex1"
+version = "0.1.0"
+description = "usage of poetry"
+package-mode = false
+authors = ["rmandimb"]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+pandas = ">=2.1.0"
+numpy = ">=1.25.0"
+requests = ">=2.31.0"
+matplotlib = ">=3.7.2"
+python-dotenv = ">=1.0.0"
+
+[build-system]
+requires = ["poetry-core"]
